@@ -1,0 +1,95 @@
+[
+  {
+    "id": "r1",
+    "title": "Reliance Industries — Refining cycle peaks, retail still ramps",
+    "product": "Stocks",
+    "sector": "Energy",
+    "rating": "Buy",
+    "priceTarget": 3200,
+    "summary": "We see 18% upside led by Jio ARPU and retail SSSG.",
+    "bullets": [
+      "Q3 EBITDA beat consensus by 6%",
+      "Retail revenue up 23% YoY",
+      "Refining margins normalizing but stable above mid-cycle"
+    ],
+    "publishedAt": "2026-05-12T09:00:00Z",
+    "analystId": "a1",
+    "analystName": "Vikram Shah",
+    "version": "v2.1",
+    "riskFactors": ["Crude price volatility", "Telecom tariff regulation"],
+    "disclosures": "Analyst holds no position. Firm has no banking relationship in last 12 months."
+  },
+  {
+    "id": "r2",
+    "title": "HDFC Bank — Merger synergies on track, NIM stable",
+    "product": "Stocks",
+    "sector": "Financials",
+    "rating": "Buy",
+    "priceTarget": 1850,
+    "summary": "Best-in-class on asset quality; deposit cost pressure easing.",
+    "bullets": [
+      "Slippage at 1.1% — multi-year low",
+      "Deposit growth 19% YoY",
+      "CASA ratio recovering"
+    ],
+    "publishedAt": "2026-05-10T11:00:00Z",
+    "analystId": "a2",
+    "analystName": "Neha Bansal",
+    "version": "v1.4",
+    "riskFactors": ["Integration execution", "Rate cycle"],
+    "disclosures": "Analyst holds no position."
+  },
+  {
+    "id": "r3",
+    "title": "ICICI Pru Bluechip Fund — Top large-cap pick for FY27",
+    "product": "MF",
+    "sector": "Mutual Fund",
+    "rating": "Buy",
+    "summary": "Consistent alpha, low expense ratio, 4-star track record.",
+    "bullets": [
+      "5Y CAGR 17.2% vs. Nifty 100 14.1%",
+      "Standard deviation lower than category avg.",
+      "Manager tenure 8+ years"
+    ],
+    "publishedAt": "2026-05-08T08:30:00Z",
+    "analystId": "a1",
+    "analystName": "Vikram Shah",
+    "version": "v3.0",
+    "riskFactors": ["Market drawdown", "Style drift"],
+    "disclosures": "Distributor commission disclosed separately."
+  },
+  {
+    "id": "r4",
+    "title": "Gold ETF — Tactical add on dollar weakness",
+    "product": "Commodities",
+    "sector": "Precious Metals",
+    "rating": "Hold",
+    "summary": "Hedge value intact; near-term upside capped by Fed path.",
+    "bullets": [
+      "Central bank buying continues",
+      "Real yields stabilizing",
+      "INR depreciation supportive"
+    ],
+    "publishedAt": "2026-05-05T10:00:00Z",
+    "analystId": "a3",
+    "analystName": "Sameer Joshi",
+    "version": "v1.0",
+    "riskFactors": ["USD strength", "Risk-on rotation"],
+    "disclosures": "No conflict."
+  },
+  {
+    "id": "r5",
+    "title": "Bajaj Housing IPO — Subscribe for listing gains",
+    "product": "IPO",
+    "sector": "Financials",
+    "rating": "Buy",
+    "summary": "Strong parentage, attractive valuation at 2.1x P/B.",
+    "bullets": ["AUM growth 30% CAGR", "GNPA <0.5%", "ROE 16%+ sustainable"],
+    "publishedAt": "2026-05-14T07:00:00Z",
+    "analystId": "a2",
+    "analystName": "Neha Bansal",
+    "version": "v1.0",
+    "riskFactors": ["Housing cycle", "Rate sensitivity"],
+    "disclosures": "Firm acted as syndicate member."
+  }
+]

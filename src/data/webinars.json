@@ -1,0 +1,6 @@
+[
+  { "id": "w1", "title": "FY27 Equity Outlook", "date": "2026-05-22T15:00:00Z", "durationMin": 60, "product": "Stocks", "upcoming": true },
+  { "id": "w2", "title": "Why PMS now? — Manager Q&A", "date": "2026-05-28T14:00:00Z", "durationMin": 45, "product": "PMS/AIF", "upcoming": true },
+  { "id": "w3", "title": "Debt funds in a rate-cut cycle", "date": "2026-04-18T11:00:00Z", "durationMin": 50, "product": "MF", "replayUrl": "/replay/w3", "upcoming": false },
+  { "id": "w4", "title": "Gold allocation framework", "date": "2026-03-20T16:00:00Z", "durationMin": 40, "product": "Commodities", "replayUrl": "/replay/w4", "upcoming": false }
+]

@@ -1,0 +1,666 @@
+{
+  "categories": [
+    {
+      "id": "mutual-funds",
+      "slug": "mutual-funds",
+      "name": "Mutual Funds",
+      "type": "wealth-creator",
+      "subType": "passive",
+      "icon": "TrendingUp",
+      "description": "Professionally managed pooled investment vehicle",
+      "clientProfile": "Age 25–55, moderate risk, SIP-friendly, first-time investors",
+      "minTicket": "₹500 SIP",
+      "riskLevel": "Moderate",
+      "files": [
+        {
+          "id": "mf-001",
+          "name": "Mutual Funds — Product Overview",
+          "type": "pdf",
+          "url": "https://docs.google.com/document/d/MOCK_MF_OVERVIEW/edit",
+          "size": "2.4 MB",
+          "uploadedAt": "2026-04-10",
+          "tags": ["overview", "pitch"]
+        },
+        {
+          "id": "mf-002",
+          "name": "MF Performance Tracker Q1 2026",
+          "type": "xlsx",
+          "url": "https://docs.google.com/spreadsheets/d/MOCK_MF_TRACKER/edit",
+          "size": "1.1 MB",
+          "uploadedAt": "2026-04-01",
+          "tags": ["performance", "data"]
+        },
+        {
+          "id": "mf-003",
+          "name": "Client Pitch Deck — Mutual Funds",
+          "type": "pptx",
+          "url": "https://docs.google.com/presentation/d/MOCK_MF_DECK/edit",
+          "size": "5.8 MB",
+          "uploadedAt": "2026-03-15",
+          "tags": ["pitch", "presentation"]
+        },
+        {
+          "id": "mf-004",
+          "name": "How to Explain MF to a First-Timer",
+          "type": "video",
+          "url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+          "duration": "8:24",
+          "uploadedAt": "2026-02-20",
+          "tags": ["training", "explainer"]
+        }
+      ],
+      "talkingPoints": [
+        "SIP as low as ₹500 — lowest barrier to entry in any investment product",
+        "Professional fund management removes the need for client to track markets daily",
+        "SEBI-regulated and transparent — NAV published daily, no hidden charges",
+        "Liquidity advantage over FDs — redeem any time without penalty (except ELSS)",
+        "Tax efficiency: LTCG at 10% above ₹1L vs 30% on FD interest"
+      ],
+      "recentEnhancements": [
+        {
+          "date": "2026-04-15",
+          "title": "New SIP top-up automation available",
+          "description": "Clients can now set auto step-up SIPs — 10% annual increment without manual intervention. Strong pitch point for salaried clients getting annual increments."
+        },
+        {
+          "date": "2026-03-01",
+          "title": "New fund category: Sectoral AI & Tech funds",
+          "description": "3 new AI-themed sectoral funds launched. High interest from HNI and tech-savvy clients. Use for opportunistic conversations."
+        }
+      ]
+    },
+    {
+      "id": "ipo",
+      "slug": "ipo",
+      "name": "IPO",
+      "type": "wealth-creator",
+      "icon": "Rocket",
+      "description": "Initial Public Offerings — primary market opportunities",
+      "clientProfile": "Aggressive investors, opportunistic, age 28–55, demat ready",
+      "minTicket": "₹14,000–₹15,000 (1 lot)",
+      "riskLevel": "High",
+      "files": [
+        {
+          "id": "ipo-001",
+          "name": "IPO Process & Application Walkthrough",
+          "type": "pdf",
+          "url": "https://docs.google.com/document/d/MOCK_IPO_GUIDE/edit",
+          "size": "1.8 MB",
+          "uploadedAt": "2026-05-02",
+          "tags": ["guide", "process"]
+        },
+        {
+          "id": "ipo-002",
+          "name": "Upcoming IPO Pipeline — May 2026",
+          "type": "xlsx",
+          "url": "https://docs.google.com/spreadsheets/d/MOCK_IPO_PIPELINE/edit",
+          "size": "640 KB",
+          "uploadedAt": "2026-05-10",
+          "tags": ["pipeline", "data"]
+        },
+        {
+          "id": "ipo-003",
+          "name": "Client Deck — Why IPOs Now",
+          "type": "pptx",
+          "url": "https://docs.google.com/presentation/d/MOCK_IPO_DECK/edit",
+          "size": "4.2 MB",
+          "uploadedAt": "2026-04-22",
+          "tags": ["pitch"]
+        }
+      ],
+      "talkingPoints": [
+        "Listing-day gains average 18% over last 3 years on quality IPOs",
+        "ASBA-based application — funds blocked, not debited, until allotment",
+        "Mainboard vs SME IPO — risk profile materially different, recommend mainboard for new investors",
+        "Allocation lottery for retail — apply via family demats to improve probability"
+      ],
+      "recentEnhancements": [
+        {
+          "date": "2026-05-05",
+          "title": "UPI mandate now under 5 minutes",
+          "description": "Updated UPI flow reduces application time to under 5 minutes end-to-end. Improves close-rate on impulse interest."
+        }
+      ]
+    },
+    {
+      "id": "pms-aif",
+      "slug": "pms-aif",
+      "name": "PMS / AIF",
+      "type": "wealth-creator",
+      "icon": "Briefcase",
+      "description": "Bespoke equity portfolios for HNI / UHNI investors",
+      "clientProfile": "HNI, ₹50L+ liquid, aggressive, age 35–60",
+      "minTicket": "₹50,00,000 (PMS) · ₹1 Cr (AIF Cat III)",
+      "riskLevel": "High",
+      "files": [
+        {
+          "id": "pms-001",
+          "name": "PMS Mandate Comparison Sheet",
+          "type": "xlsx",
+          "url": "https://docs.google.com/spreadsheets/d/MOCK_PMS_COMP/edit",
+          "size": "2.0 MB",
+          "uploadedAt": "2026-04-28",
+          "tags": ["comparison", "data"]
+        },
+        {
+          "id": "pms-002",
+          "name": "AIF Category III — Strategy Deck",
+          "type": "pptx",
+          "url": "https://docs.google.com/presentation/d/MOCK_AIF_DECK/edit",
+          "size": "6.1 MB",
+          "uploadedAt": "2026-04-18",
+          "tags": ["pitch", "aif"]
+        },
+        {
+          "id": "pms-003",
+          "name": "PMS Disclosure Document — SEBI mandated",
+          "type": "pdf",
+          "url": "https://docs.google.com/document/d/MOCK_PMS_DD/edit",
+          "size": "3.4 MB",
+          "uploadedAt": "2026-03-30",
+          "tags": ["compliance", "disclosure"]
+        }
+      ],
+      "talkingPoints": [
+        "Direct stock ownership — unlike MFs, the portfolio is in the client's demat",
+        "Manager has skin-in-the-game — most PMS managers run their own capital alongside",
+        "Customisable mandate — sector tilts and exclusions possible",
+        "Net-of-fee 3yr alpha vs Nifty: 4–6% on top-quartile mandates",
+        "Lock-in zero, but recommend 3-yr minimum view"
+      ],
+      "recentEnhancements": [
+        {
+          "date": "2026-04-10",
+          "title": "New small-cap focused PMS onboarded",
+          "description": "Added a high-conviction small-cap PMS with a 25-stock concentrated mandate. Track record of 28% CAGR over 5 years. For aggressive HNI only."
+        }
+      ]
+    },
+    {
+      "id": "etfs",
+      "slug": "etfs",
+      "name": "ETFs",
+      "type": "wealth-creator",
+      "icon": "BarChart3",
+      "description": "Exchange-traded funds — low-cost index exposure",
+      "clientProfile": "Cost-conscious, DIY-oriented, age 25–60, all risk profiles",
+      "minTicket": "1 unit (~₹250–₹3,000 depending on ETF)",
+      "riskLevel": "Low to Moderate",
+      "files": [
+        {
+          "id": "etf-001",
+          "name": "ETF Universe — Equity, Debt, Gold, International",
+          "type": "pdf",
+          "url": "https://docs.google.com/document/d/MOCK_ETF_UNIVERSE/edit",
+          "size": "1.6 MB",
+          "uploadedAt": "2026-04-05",
+          "tags": ["overview"]
+        },
+        {
+          "id": "etf-002",
+          "name": "ETF vs Index MF Comparison",
+          "type": "xlsx",
+          "url": "https://docs.google.com/spreadsheets/d/MOCK_ETF_VS_IF/edit",
+          "size": "480 KB",
+          "uploadedAt": "2026-03-22",
+          "tags": ["comparison"]
+        }
+      ],
+      "talkingPoints": [
+        "Expense ratios 0.05–0.20% — fraction of active MF cost",
+        "Tradable intraday like stocks — flexibility advantage for tactical clients",
+        "International ETFs give USD exposure without LRS hassle",
+        "Tax treatment same as equity MFs"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "bonds",
+      "slug": "bonds",
+      "name": "Bonds",
+      "type": "wealth-preserver",
+      "icon": "Landmark",
+      "description": "Fixed-income instruments — government, PSU, and corporate",
+      "clientProfile": "Conservative, retiree, capital preservation seekers, age 45+",
+      "minTicket": "₹10,000 (G-Sec via RBI Retail Direct)",
+      "riskLevel": "Low",
+      "files": [
+        {
+          "id": "bond-001",
+          "name": "Bond Yields Snapshot — May 2026",
+          "type": "xlsx",
+          "url": "https://docs.google.com/spreadsheets/d/MOCK_BOND_YIELDS/edit",
+          "size": "320 KB",
+          "uploadedAt": "2026-05-12",
+          "tags": ["yields", "data"]
+        },
+        {
+          "id": "bond-002",
+          "name": "G-Sec via RBI Retail Direct — Step by Step",
+          "type": "pdf",
+          "url": "https://docs.google.com/document/d/MOCK_GSEC_GUIDE/edit",
+          "size": "1.1 MB",
+          "uploadedAt": "2026-04-08",
+          "tags": ["process", "guide"]
+        },
+        {
+          "id": "bond-003",
+          "name": "Corporate Bond Risk Framework",
+          "type": "pdf",
+          "url": "https://docs.google.com/document/d/MOCK_BOND_RISK/edit",
+          "size": "880 KB",
+          "uploadedAt": "2026-03-28",
+          "tags": ["risk", "framework"]
+        }
+      ],
+      "talkingPoints": [
+        "G-Sec yields at 7%+ — sovereign-safe with no credit risk",
+        "Indexation benefit on holdings >3 years materially improves post-tax returns",
+        "Corporate bonds — stick to AAA / AA+ for first-time bond investors",
+        "Laddered portfolio (multiple maturities) reduces reinvestment risk"
+      ],
+      "recentEnhancements": [
+        {
+          "date": "2026-04-25",
+          "title": "New tax-free PSU bond tranches listed",
+          "description": "REC and IRFC tax-free bonds now trading at 6.1% YTM. Equivalent to 8.7% pre-tax for clients in 30% slab — strong FD alternative pitch."
+        }
+      ]
+    },
+    {
+      "id": "term-insurance",
+      "slug": "term-insurance",
+      "name": "Term Insurance",
+      "type": "wealth-preserver",
+      "icon": "Shield",
+      "description": "Pure-protection life cover — no investment component",
+      "clientProfile": "Anyone with dependents, age 25–55, especially primary earners",
+      "minTicket": "₹500–₹2,000 / month premium",
+      "riskLevel": "None (protection)",
+      "files": [
+        {
+          "id": "term-001",
+          "name": "Term Insurance Need Calculator",
+          "type": "xlsx",
+          "url": "https://docs.google.com/spreadsheets/d/MOCK_TERM_CALC/edit",
+          "size": "240 KB",
+          "uploadedAt": "2026-04-12",
+          "tags": ["calculator", "tool"]
+        },
+        {
+          "id": "term-002",
+          "name": "Why Term — Not Endowment — Client Deck",
+          "type": "pptx",
+          "url": "https://docs.google.com/presentation/d/MOCK_TERM_DECK/edit",
+          "size": "3.2 MB",
+          "uploadedAt": "2026-03-18",
+          "tags": ["pitch", "education"]
+        }
+      ],
+      "talkingPoints": [
+        "₹1 Cr cover for ₹10–15k annual premium at age 30 — unbeatable protection-per-rupee",
+        "Premium is locked at entry age for the entire policy term",
+        "Pure protection — never mix with investment; keep them separate",
+        "Riders: critical illness, accidental death — typically add 10–15% to premium"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "stocks-investment",
+      "slug": "stocks-investment",
+      "name": "Stocks (Investment)",
+      "type": "wealth-creator",
+      "icon": "LineChart",
+      "description": "Direct equity for long-term wealth creation",
+      "clientProfile": "Age 28–55, moderate-to-aggressive, demat-ready",
+      "minTicket": "₹5,000+",
+      "riskLevel": "High",
+      "files": [],
+      "talkingPoints": [
+        "Long-term equity ownership — compounding over 10+ years",
+        "Direct stocks vs MFs — control trade-off, suits engaged investors"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "stocks-trading",
+      "slug": "stocks-trading",
+      "name": "Stocks (Trading)",
+      "type": "wealth-creator",
+      "icon": "Activity",
+      "description": "Short-term equity trading strategies",
+      "clientProfile": "Active traders, risk-aware, age 25–50",
+      "minTicket": "₹25,000+",
+      "riskLevel": "Very High",
+      "files": [],
+      "talkingPoints": [
+        "Intraday and swing trading require disciplined risk management",
+        "Position sizing typically 1–2% per trade"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "futures-options",
+      "slug": "futures-options",
+      "name": "Futures & Options",
+      "type": "wealth-creator",
+      "icon": "Sigma",
+      "description": "Derivatives for hedging and leveraged exposure",
+      "clientProfile": "Sophisticated investors, SEBI-eligible, age 30+",
+      "minTicket": "Lot-based margin (₹1L+ typical)",
+      "riskLevel": "Very High",
+      "files": [],
+      "talkingPoints": [
+        "Hedging core portfolio — protective puts on Nifty/Bank Nifty",
+        "Avoid naked option selling without strict stop-loss discipline"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "commodities",
+      "slug": "commodities",
+      "name": "Commodities",
+      "type": "wealth-creator",
+      "icon": "Wheat",
+      "description": "Gold, silver, energy, and agri futures",
+      "clientProfile": "Diversification seekers, age 30–55",
+      "minTicket": "Lot-based",
+      "riskLevel": "High",
+      "files": [],
+      "talkingPoints": [
+        "Commodity allocation 5–10% of portfolio adds diversification",
+        "Gold futures vs Gold ETF — leverage trade-off"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "margin-funding",
+      "slug": "margin-funding",
+      "name": "Margin Funding",
+      "type": "wealth-creator",
+      "icon": "CreditCard",
+      "description": "Broker-funded equity leverage",
+      "clientProfile": "Existing equity clients, demat with sufficient holdings",
+      "minTicket": "Holding-dependent",
+      "riskLevel": "High",
+      "files": [],
+      "talkingPoints": [
+        "Leverage your existing equity holdings without selling",
+        "Interest typically 9–12% — must outpace this in returns"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "slbm",
+      "slug": "slbm",
+      "name": "SLBM",
+      "type": "wealth-creator",
+      "icon": "Repeat",
+      "description": "Securities Lending & Borrowing Mechanism",
+      "clientProfile": "Long-term holders seeking yield enhancement",
+      "minTicket": "Position-dependent",
+      "riskLevel": "Low to Moderate",
+      "files": [],
+      "talkingPoints": [
+        "Earn 2–8% annualised on idle long-term holdings",
+        "SEBI-regulated framework — counterparty risk is on the exchange"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "las",
+      "slug": "las",
+      "name": "LAS",
+      "type": "wealth-creator",
+      "icon": "Wallet",
+      "description": "Loan Against Securities — liquidity without selling",
+      "clientProfile": "Clients with MF/equity portfolio needing short-term liquidity",
+      "minTicket": "₹50,000+",
+      "riskLevel": "Moderate",
+      "files": [],
+      "talkingPoints": [
+        "Lower interest rates vs personal loan (typically 9–11%)",
+        "Pledge MFs / stocks — no need to liquidate, preserve compounding"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "sif",
+      "slug": "sif",
+      "name": "SIF",
+      "type": "wealth-creator",
+      "icon": "Layers",
+      "description": "Specialised Investment Funds — new SEBI category",
+      "clientProfile": "Sophisticated investors, ₹10L+ ticket",
+      "minTicket": "₹10,00,000",
+      "riskLevel": "High",
+      "files": [],
+      "talkingPoints": [
+        "New SEBI category — bridges MF and AIF flexibility",
+        "Strategies including long-short, sector concentrated, derivatives"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "index-funds",
+      "slug": "index-funds",
+      "name": "Index Funds",
+      "type": "wealth-creator",
+      "icon": "BarChart2",
+      "description": "Passive funds tracking equity indices",
+      "clientProfile": "Cost-conscious, long-horizon, age 25–60",
+      "minTicket": "₹500 SIP",
+      "riskLevel": "Moderate",
+      "files": [],
+      "talkingPoints": [
+        "Expense ratio 0.10–0.30% — significantly lower than active MFs",
+        "Nifty 50 / Nifty Next 50 / Nifty Midcap — different risk-return profiles"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "model-funds",
+      "slug": "model-funds",
+      "name": "Model Funds",
+      "type": "wealth-creator",
+      "icon": "Grid3x3",
+      "description": "Rule-based model portfolios — rebalanced periodically",
+      "clientProfile": "Mid-ticket investors, age 30–55",
+      "minTicket": "₹1,00,000+",
+      "riskLevel": "Moderate to High",
+      "files": [],
+      "talkingPoints": [
+        "Quant-driven rebalancing removes behavioural bias",
+        "Transparent rules — client knows exactly what triggers a switch"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "private-equity",
+      "slug": "private-equity",
+      "name": "Private Equity",
+      "type": "wealth-creator",
+      "icon": "Building2",
+      "description": "Pre-IPO and private market opportunities",
+      "clientProfile": "UHNI, ₹1Cr+ ticket, 7–10 yr lock-in tolerant",
+      "minTicket": "₹1,00,00,000",
+      "riskLevel": "Very High",
+      "files": [],
+      "talkingPoints": [
+        "Long lock-in (7–10 yrs) — only for capital genuinely not needed near-term",
+        "Vintage diversification critical — never go all-in on one fund year"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "gift-city",
+      "slug": "gift-city",
+      "name": "Gift City",
+      "type": "wealth-creator",
+      "icon": "Globe2",
+      "description": "GIFT City IFSC products — USD-denominated, tax-efficient",
+      "clientProfile": "Globally-oriented HNI, USD exposure seekers",
+      "minTicket": "USD-denominated (varies by product)",
+      "riskLevel": "Moderate to High",
+      "files": [],
+      "talkingPoints": [
+        "Resident Indians can invest under LRS — $250k/year limit",
+        "Tax-favourable structure for international fund access"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "mld",
+      "slug": "mld",
+      "name": "MLD",
+      "type": "wealth-creator",
+      "icon": "Link2",
+      "description": "Market-Linked Debentures — structured products",
+      "clientProfile": "HNI, ₹25L+ ticket, capital protection seekers",
+      "minTicket": "₹25,00,000",
+      "riskLevel": "Moderate",
+      "files": [],
+      "talkingPoints": [
+        "Principal protection with upside linked to an underlying (often Nifty)",
+        "Post-2023 budget: now taxed as short-term — pitch carefully on post-tax basis"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "reits",
+      "slug": "reits",
+      "name": "Real Estate / REITs",
+      "type": "wealth-creator",
+      "icon": "Home",
+      "description": "Real Estate Investment Trusts — commercial property exposure",
+      "clientProfile": "Yield-seeking, age 30–60, moderate risk",
+      "minTicket": "1 unit (~₹300)",
+      "riskLevel": "Moderate",
+      "files": [],
+      "talkingPoints": [
+        "Distribution yield 6–7% — quarterly payouts",
+        "Liquid alternative to direct real estate — no rental or maintenance hassle"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "gold-silver-etf",
+      "slug": "gold-silver-etf",
+      "name": "Gold / Silver ETF",
+      "type": "wealth-preserver",
+      "icon": "Coins",
+      "description": "Precious metals via exchange-traded route",
+      "clientProfile": "All profiles, 5–10% portfolio hedge allocation",
+      "minTicket": "1 unit (~₹60–₹80)",
+      "riskLevel": "Low to Moderate",
+      "files": [],
+      "talkingPoints": [
+        "Hedge against rupee weakness and inflation",
+        "ETF route avoids storage and purity concerns of physical gold"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "index-fof",
+      "slug": "index-fof",
+      "name": "Index Funds / FOF",
+      "type": "wealth-preserver",
+      "icon": "Boxes",
+      "description": "Fund-of-funds for diversified passive exposure",
+      "clientProfile": "Hands-off investors, age 30–60",
+      "minTicket": "₹500 SIP",
+      "riskLevel": "Moderate",
+      "files": [],
+      "talkingPoints": [
+        "Single fund, multiple indices — instant diversification",
+        "Slightly higher TER vs direct index fund — convenience trade-off"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "corporate-fd",
+      "slug": "corporate-fd",
+      "name": "Corporate FD",
+      "type": "wealth-preserver",
+      "icon": "PiggyBank",
+      "description": "Higher-yield fixed deposits from NBFCs and corporates",
+      "clientProfile": "Conservative, age 45+, FD ladder users",
+      "minTicket": "₹10,000+",
+      "riskLevel": "Low",
+      "files": [],
+      "talkingPoints": [
+        "100–200 bps premium over bank FD — stick to AAA-rated only",
+        "Cumulative vs non-cumulative — match payout frequency to client need"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "ulip",
+      "slug": "ulip",
+      "name": "ULIP",
+      "type": "wealth-preserver",
+      "icon": "Umbrella",
+      "description": "Unit-Linked Insurance Plans",
+      "clientProfile": "Tax-saver seekers under 80C, age 25–45",
+      "minTicket": "₹2,000–₹10,000 / month premium",
+      "riskLevel": "Moderate",
+      "files": [],
+      "talkingPoints": [
+        "Combines insurance + investment — clarify cover adequacy first",
+        "5-yr lock-in; switch between equity/debt funds without tax"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "health-insurance",
+      "slug": "health-insurance",
+      "name": "Health Insurance",
+      "type": "wealth-preserver",
+      "icon": "HeartPulse",
+      "description": "Medical cover — individual, family floater, top-up",
+      "clientProfile": "Everyone, family-priority age 30+",
+      "minTicket": "₹500–₹2,000 / month premium",
+      "riskLevel": "None (protection)",
+      "files": [],
+      "talkingPoints": [
+        "₹10L base + ₹50L super top-up — most cost-efficient structure",
+        "Day-1 PED waiver and no-claim bonus matter more than premium"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "guaranteed-returns",
+      "slug": "guaranteed-returns",
+      "name": "Guaranteed Returns",
+      "type": "wealth-preserver",
+      "icon": "BadgeCheck",
+      "description": "Guaranteed-return insurance plans (non-par)",
+      "clientProfile": "Capital-preservation, retirees, age 50+",
+      "minTicket": "₹50,000+ annual premium",
+      "riskLevel": "Low",
+      "files": [],
+      "talkingPoints": [
+        "Locked-in IRR — useful in falling-rate cycles",
+        "Returns are tax-free under 10(10D) subject to premium-to-cover ratios"
+      ],
+      "recentEnhancements": []
+    },
+    {
+      "id": "loan",
+      "slug": "loan",
+      "name": "Loan",
+      "type": "wealth-preserver",
+      "icon": "Banknote",
+      "description": "Personal, home, education, and business loan referrals",
+      "clientProfile": "Liquidity-need clients, age 25–55",
+      "minTicket": "Need-based",
+      "riskLevel": "N/A",
+      "files": [],
+      "talkingPoints": [
+        "Compare across lenders — process fee + ROI + prepayment terms",
+        "Home loan tax benefits under 24(b) and 80C still material"
+      ],
+      "recentEnhancements": []
+    }
+  ]
+}

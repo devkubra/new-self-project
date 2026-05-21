@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(npx create-vite@latest . --template react-ts --overwrite)",
+      "Bash(npm install *)",
+      "Bash(npx tailwindcss *)",
+      "Bash(tail -3 /private/tmp/claude-501/-Users-suhail-Resource-Center/e4298370-ec09-4912-8535-290d42124b7e/tasks/bi28kbahw.output)",
+      "Bash(ls node_modules/zustand)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(curl -s http://localhost:5173/src/main.tsx)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:5173/login)",
+      "Bash(/usr/bin/curl -s -o /dev/null -w \"%{http_code} /login\\\\n\" http://localhost:5173/login)",
+      "WebFetch(domain:ssit.equitywala.com)",
+      "Bash(/usr/bin/curl -sL \"https://equitywala-assets.s3.ap-south-1.amazonaws.com/Favicon.png\" -o \"/Users/suhail/Resource Center/public/favicon.png\")"
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "c1",
+    "name": "Anita Desai",
+    "riskProfile": "Moderate",
+    "lastContact": "2026-05-15T11:30:00Z",
+    "nextAction": "Send Q4 portfolio review",
+    "engagementScore": 82,
+    "notes": "Prefers WhatsApp updates. Daughter's college fund target 2028.",
+    "holdingsSnapshot": [
+      { "instrument": "ICICI Pru Bluechip", "value": 1850000, "allocation": 45 },
+      { "instrument": "HDFC Mid-Cap Opp", "value": 1100000, "allocation": 27 },
+      { "instrument": "Gold ETF", "value": 600000, "allocation": 15 },
+      { "instrument": "Liquid MF", "value": 520000, "allocation": 13 }
+    ],
+    "timeline": [
+      { "at": "2026-05-15T11:30:00Z", "type": "call", "summary": "Reviewed equity allocation; agreed to top up SIP by ₹5k" },
+      { "at": "2026-05-12T09:15:00Z", "type": "share", "summary": "Shared Reliance research note" },
+      { "at": "2026-05-08T14:00:00Z", "type": "meeting", "summary": "Quarterly review at Bandra office" }
+    ],
+    "sharedResearch": [
+      { "researchId": "r1", "sharedAt": "2026-05-12T09:15:00Z", "opened": true },
+      { "researchId": "r3", "sharedAt": "2026-05-09T10:00:00Z", "opened": true },
+      { "researchId": "r4", "sharedAt": "2026-05-06T08:00:00Z", "opened": false }
+    ]
+  },
+  {
+    "id": "c2",
+    "name": "Vikrant Singh",
+    "riskProfile": "Aggressive",
+    "lastContact": "2026-05-16T16:00:00Z",
+    "nextAction": "Pitch PMS — eligibility confirmed",
+    "engagementScore": 91,
+    "notes": "Founder, recent liquidity event. Open to concentrated equity.",
+    "holdingsSnapshot": [
+      { "instrument": "Direct Stocks", "value": 12000000, "allocation": 60 },
+      { "instrument": "PMS (existing)", "value": 5000000, "allocation": 25 },
+      { "instrument": "Liquid MF", "value": 3000000, "allocation": 15 }
+    ],
+    "timeline": [
+      { "at": "2026-05-16T16:00:00Z", "type": "call", "summary": "Discussed AIF Cat III interest" },
+      { "at": "2026-05-14T07:30:00Z", "type": "share", "summary": "Shared Bajaj Housing IPO note" }
+    ],
+    "sharedResearch": [
+      { "researchId": "r5", "sharedAt": "2026-05-14T07:30:00Z", "opened": true },
+      { "researchId": "r2", "sharedAt": "2026-05-10T11:30:00Z", "opened": true }
+    ]
+  },
+  {
+    "id": "c3",
+    "name": "Meera Krishnan",
+    "riskProfile": "Conservative",
+    "lastContact": "2026-05-09T10:00:00Z",
+    "nextAction": "Re-balance toward debt — overdue",
+    "engagementScore": 54,
+    "notes": "Retiree, monthly income need ₹45k. Anxious about equity drawdowns.",
+    "holdingsSnapshot": [
+      { "instrument": "Debt MF", "value": 4500000, "allocation": 55 },
+      { "instrument": "FD", "value": 2000000, "allocation": 25 },
+      { "instrument": "Equity MF", "value": 1600000, "allocation": 20 }
+    ],
+    "timeline": [
+      { "at": "2026-05-09T10:00:00Z", "type": "note", "summary": "Client called concerned about market volatility" },
+      { "at": "2026-05-03T15:00:00Z", "type": "meeting", "summary": "Annual review" }
+    ],
+    "sharedResearch": [
+      { "researchId": "r4", "sharedAt": "2026-05-06T08:00:00Z", "opened": false }
+    ]
+  }
+]

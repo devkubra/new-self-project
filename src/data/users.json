@@ -1,0 +1,5 @@
+[
+  { "id": "u1", "name": "Aarav Mehta", "role": "sales", "sebiReg": "INH000012345" },
+  { "id": "u2", "name": "Priya Iyer", "role": "rm", "sebiReg": "INH000067890" },
+  { "id": "u3", "name": "Rohan Kapoor", "role": "partner", "sebiReg": "INH000011223" }
+]

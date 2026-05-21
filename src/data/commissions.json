@@ -1,0 +1,6 @@
+[
+  { "product": "Equity MF", "clientCount": 142, "period": "Q4 FY26", "accrued": 1850000, "paid": 1620000, "pending": 230000, "status": "Partial" },
+  { "product": "PMS", "clientCount": 18, "period": "Q4 FY26", "accrued": 4200000, "paid": 4200000, "pending": 0, "status": "Paid" },
+  { "product": "AIF Cat III", "clientCount": 6, "period": "Q4 FY26", "accrued": 2800000, "paid": 0, "pending": 2800000, "status": "Pending" },
+  { "product": "Debt MF", "clientCount": 87, "period": "Q4 FY26", "accrued": 410000, "paid": 410000, "pending": 0, "status": "Paid" }
+]

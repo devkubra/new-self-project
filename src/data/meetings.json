@@ -1,0 +1,4 @@
+[
+  { "id": "m1", "clientId": "c1", "analyst": "Vikram Shah", "bookedAt": "2026-05-20T10:00:00Z", "notes": "Quarterly review prep" },
+  { "id": "m2", "clientId": "c2", "analyst": "Neha Bansal", "bookedAt": "2026-05-21T15:30:00Z", "notes": "PMS onboarding walkthrough" }
+]
